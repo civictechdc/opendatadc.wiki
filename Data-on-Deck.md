@@ -2,3 +2,5 @@ Data on Deck
 Datasets that need to be harvested and brought into the portal.  
 
 [District of Columbia Topo Birding, Birdwatching and Outdoor Maps & Locations Directory - MyBirdMaps.com](http://www.mybirdmaps.com/topo-maps/US-birding-locations/District_of_Columbia/)  
+[Washington District of Columbia Historical Markers](http://www.hmdb.org/results.asp?County=Washington&State=District%20of%20Columbia)  
+[The Washington City Canal (PDF)](http://www.jstor.org.sci-hub.cc/stable/40067664)  
