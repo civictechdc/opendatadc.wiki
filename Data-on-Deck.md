@@ -14,3 +14,5 @@ District of Columbia, United States GZD Data Archive
 [DC National Healthcare Quality and Disparities Reports](https://nhqrnet.ahrq.gov/inhqrdr/District%20of%20Columbia/benchmark/summary/All_Measures/All_Topics)
 
 [Maryland & District of Columbia USDA Plant Hardiness Zone  (JPG)](http://planthardiness.ars.usda.gov/PHZMWeb/Images/72DPI/mddc.jpg)  
+[Rail Transit Station Area Development: Small Area Modeling in Washington DC](http://www.tandfebooks.com/isbn/9781315490014)  
+[Washington, D.C. From Landsat7 - NASA EarthObservatory](https://earthobservatory.nasa.gov/IOTD/view.php?id=449&src=ve)  
