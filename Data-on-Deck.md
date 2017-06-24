@@ -13,3 +13,4 @@ District of Columbia, United States GZD Data Archive
 [http://mgrs-data.org/wp-content/uploads/2011/09/geoplan_mgrs_20110907.jpg](http://mgrs-data.org/wp-content/uploads/2011/09/geoplan_mgrs_20110907.jpg)  
 [DC National Healthcare Quality and Disparities Reports](https://nhqrnet.ahrq.gov/inhqrdr/District%20of%20Columbia/benchmark/summary/All_Measures/All_Topics)
 
+[Maryland & District of Columbia USDA Plant Hardiness Zone  (JPG)](http://planthardiness.ars.usda.gov/PHZMWeb/Images/72DPI/mddc.jpg)  
