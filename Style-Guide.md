@@ -1,8 +1,8 @@
 # [dc.gov Style Guide](http://rui.dc.gov/style-guide/#)  
 
 ## Color Palette  
-.sg-dc-text{color:#444}  
-.sg-dc-headings{color:#20394f}  
+.sg-dc-text{#444}  
+.sg-dc-headings{#20394f}  
 .sg-red{#de4156}  
 .sg-blue-bright{#0038b1}  
 .sg-blue-darker{#2b4888}  
