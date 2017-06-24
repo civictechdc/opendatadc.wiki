@@ -6,7 +6,9 @@ Datasets that need to be harvested and brought into the portal.
 [The Washington City Canal (PDF)](http://www.jstor.org.sci-hub.cc/stable/40067664)  
 [Washington, DC Home Sales Statistics](http://gcaar.com/toolkit_ektid1592.aspx)  
 [Washington, DC Home Sales Statistics 1999-2005](http://gcaar.com/toolkit_ektid4278.aspx)  
+
 District of Columbia, United States GZD Data Archive  
 [http://mgrs-data.org/data/north/mgrs_18s_100m.zip](http://mgrs-data.org/data/north/mgrs_18s_100m.zip)
 [ftp://mgrs-data.org/pub/mgrs/data/north/mgrs_18s_100m.zip](ftp://mgrs-data.org/pub/mgrs/data/north/mgrs_18s_100m.zip)
 [http://mgrs-data.org/wp-content/uploads/2011/09/geoplan_mgrs_20110907.jpg](http://mgrs-data.org/wp-content/uploads/2011/09/geoplan_mgrs_20110907.jpg)  
+
