@@ -20,3 +20,8 @@ District of Columbia, United States GZD Data Archive
 [Truck Shipments Across the Woodrow Wilson Bridge - Value and Tonnage in 1993](http://ntl.bts.gov/lib/7000/7200/7284/ts3.pdf)  
 [County Business Patterns 1996 - District of Columbia](http://ntl.bts.gov/lib/15000/15600/15617/PB2000100161.pdf)  
 [District of Columbia Transportation by the Numbers](https://www.rita.dot.gov/bts/sites/rita.dot.gov.bts/files/district_of_columbia.pdf)  
+
+[Clean Energy DC Report](http://doee.dc.gov/publication/cleanenergydc)  
+[Clean Energy DC: Summary Report - 5.2 MB (pdf)](http://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/Clean_Energy_DC_Summary_Report_2016_FINAL_pages_010517.pdf)  
+[Clean Energy DC: Draft Full Report - 4.4 MB (pdf)](http://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/Clean_Energy_DC_2016_final_print_single_pages_102616_print.pdf)  
+
